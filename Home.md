@@ -1,2 +1,1 @@
-Welcome to the ITA-CES-22-2016 wiki!
-
+Wiki destinada aos projetos de CES 22 do ano de 2016
